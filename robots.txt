@@ -1,4 +1,21 @@
+# Iedereen welkom, ook zoek- en AI-assistenten.
 User-agent: *
+Allow: /
+
+# Zoekmachines achter AI-assistenten (ChatGPT, Claude, Perplexity, Gemini, Copilot, Grok)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: xAI-Bot
 Allow: /
 
 Sitemap: https://tegenlicht.be/sitemap.xml
